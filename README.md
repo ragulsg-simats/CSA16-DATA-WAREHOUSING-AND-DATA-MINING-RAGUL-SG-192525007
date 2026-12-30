@@ -1,21 +1,22 @@
-# ☁️ CSA15 – Cloud Computing and Big Data
+# 🗄️ CSA16 – Data Warehousing and Data Mining
 
-![Course](https://img.shields.io/badge/Course-CSA15-blue)
-![Domain](https://img.shields.io/badge/Domain-Cloud_%26_Big_Data-FF9900)
+![Course](https://img.shields.io/badge/Course-CSA16-blue)
+![Domain](https://img.shields.io/badge/Domain-Data_Analytics-00897B)
 ![Academic](https://img.shields.io/badge/SIMATS-Academic-purple)
 
 ## 📖 Overview
 
-Academic repository exploring cloud computing technologies, distributed systems and large-scale data processing techniques.
+Academic repository focused on data warehouse architectures, analytical processing and knowledge discovery from large datasets.
 
 ## 📚 Topics Covered
 
-- Cloud computing fundamentals
-- Cloud service and deployment models
-- Virtualization and distributed computing
-- Big data architectures
-- Hadoop and MapReduce
-- Apache Spark and data analytics
+- Data warehouse architecture
+- Dimensional modelling
+- Star and snowflake schemas
+- ETL and OLAP operations
+- Data preprocessing
+- Classification and clustering
+- Association rule mining
 
 ---
 
