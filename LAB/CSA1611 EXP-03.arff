@@ -1,0 +1,22 @@
+@relation Grocery_Transactions
+
+@attribute Bread {Yes,No}
+@attribute Peanuts {Yes,No}
+@attribute Milk {Yes,No}
+@attribute Fruit {Yes,No}
+@attribute Jam {Yes,No}
+@attribute Soda {Yes,No}
+@attribute Chips {Yes,No}
+@attribute Steak {Yes,No}
+@attribute Cheese {Yes,No}
+@attribute Yogurt {Yes,No}
+
+@data
+Yes,Yes,Yes,Yes,Yes,No,No,No,No,No
+Yes,No,Yes,Yes,Yes,Yes,Yes,No,No,No
+Yes,No,No,No,Yes,Yes,Yes,Yes,No,No
+No,Yes,Yes,Yes,Yes,Yes,No,No,No,No
+Yes,No,Yes,No,Yes,Yes,Yes,No,No,No
+No,No,Yes,Yes,No,Yes,Yes,No,No,No
+No,Yes,Yes,Yes,No,Yes,No,No,No,No
+No,Yes,No,Yes,No,No,No,No,Yes,Yes
